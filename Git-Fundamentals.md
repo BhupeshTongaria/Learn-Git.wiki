@@ -196,4 +196,80 @@ Version control in Git allows you to track changes and revert when needed.
   git tag -a v1.0 -m "Version 1.0"
   ```
 
+
+Here are some key Git commands related to working with the **master** branch (or `main` branch, which is often the default in newer Git repositories):
+
+### 1. **Checkout and Switch to the Master Branch**
+Switching to the master branch:
+```bash
+git checkout master
+```
+or (for Git 2.23+):
+```bash
+git switch master
+```
+
+### 2. **Create a New Branch from Master**
+To create a new branch based on the current state of the master branch:
+```bash
+git checkout master
+git checkout -b <new-branch>
+```
+or:
+```bash
+git switch master
+git switch -c <new-branch>
+```
+
+### 3. **Merge Another Branch into Master**
+After you've finished working on another branch, you can merge it back into the master branch:
+```bash
+git checkout master
+git merge <branch-name>
+```
+
+### 4. **Pull Updates from Remote Master**
+To update your local master branch with the latest changes from the remote repository:
+```bash
+git checkout master
+git pull origin master
+```
+
+### 5. **Push Changes to the Remote Master**
+Once you've committed your changes to the master branch, push them to the remote repository:
+```bash
+git push origin master
+```
+
+### 6. **Delete the Master Branch Locally (Not Recommended)**
+If needed, you can delete the master branch locally:
+```bash
+git branch -d master
+```
+You might want to use `-D` (force delete) if the branch contains unmerged changes:
+```bash
+git branch -D master
+```
+
+### 7. **Set Master as the Default Branch**
+If your repository uses a different default branch, you can rename your branch to `master`:
+```bash
+git branch -m master
+```
+
+### 8. **Reset the Master Branch to a Specific Commit**
+To reset the master branch to a specific commit (destructive action):
+```bash
+git checkout master
+git reset --hard <commit-hash>
+```
+
+### 9. **Rebase Another Branch onto Master**
+If you want to rebase another branch on top of the latest changes from the master branch:
+```bash
+git checkout <branch-name>
+git rebase master
+```
+
+Let me know if you need any further clarification or details!
 These notes should give you a solid understanding of Git fundamentals with practical examples. Let me know if you need any more details on specific topics!
