@@ -1,0 +1,1 @@
+GitHub CLI (gh) is a command-line interface tool developed by GitHub that allows users to interact with GitHub repositories and perform various GitHub-related tasks directly from the terminal or command line. Here’s a breakdown of its features, functionalities, and use cases
