@@ -7,3 +7,4 @@
 *  `git push -u origin main`
 
 Reset URL : 
+* ` git remote set-url origin https://github.com/BhupeshTongaria/zgy-metadata-svc.git`
